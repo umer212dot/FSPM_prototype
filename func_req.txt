@@ -1,0 +1,28 @@
+1.	User Registration and Authentication
+• Functionality: Secure user sign-up and login with password encryption and session management.
+• Scalability: Designed to integrate future support for OAuth (e.g., Google, Facebook login).
+• Differentiation: Role-based access controls enable distinct user and admin functionalities for enhanced security and management.
+2.	Vehicle Browsing and Search
+• Functionality: Users can browse and filter available vehicles based on type, price, brand, or availability dates.
+• Scalability: Pagination and lazy loading techniques ensure performance even with a growing fleet.
+• Flexibility: Search filters can be extended to include advanced criteria such as fuel type or transmission.
+3.	Booking and Rental Management
+• Functionality: Customers can book vehicles for selected dates, view booking history, and receive automated confirmations.
+• Scalability: Booking conflicts are handled using real-time availability checks to support high user concurrency.
+• Differentiation: Offers dynamic pricing options based on rental duration, vehicle type, and peak seasons.
+4.	Payment Integration
+• Functionality: Secure online payments using integrated gateways like Stripe or PayPal.
+• Scalability: Future-ready to support multiple currencies and localized tax computations.
+• Flexibility: Modular payment flow supports refunds, discounts, and promo codes.
+5.	Admin Dashboard and Fleet Management
+• Functionality: Admins can add, update, or remove vehicles, view rental stats, and manage maintenance schedules.
+• Scalability: Dashboard components are modular and can be extended with analytics and performance insights.
+• Differentiation: Enables maintenance tracking with reminders and service history logs for each vehicle.
+6.	Ratings and Reviews
+• Functionality: Users can rate vehicles and leave reviews post-rental.
+• Scalability: Review data is indexed for efficient querying and moderation.
+• Differentiation: Features user verification to ensure only valid customers can post feedback, enhancing trustworthiness.
+7.	Notifications and Alerts
+• Functionality: Sends booking confirmations, return reminders, and system alerts via email and in-app notifications.
+• Scalability: Built-in support for integration with SMS APIs for critical updates.
+• Flexibility: Notification types are customizable per user preferences.

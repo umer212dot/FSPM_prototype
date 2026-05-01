@@ -1,0 +1,24 @@
+BA: Good morning. To ensure the Software Requirement Specification (SRS) is perfectly aligned with your vision, let's dive deep into the Vehicle Rental System. To start, could you elaborate on the core motivation for this project?   
+Client: Of course. Currently, our operations are manual and fragmented. We want a full-stack web application—specifically using the PERN stack (PostgreSQL, Express, React, and Node.js)—to automate the rental process from browsing to final payment. It needs to be a professional platform that serves both our customers and our internal team.   
+BA: Understood. The SRS will reflect this structural design, focusing on a layered architecture with a React.js frontend and a Node.js/Express.js backend. Who will be the primary audience for the documentation we are creating today?   
+Client: It’s for everyone involved: my supervisors for approval, the developers building the site, the QA team for testing, and eventually the maintenance staff who will handle future updates.
+BA: Let’s talk about the boundaries. What is strictly included in this version?   
+Client: The essentials are user registration, a searchable vehicle catalog, booking management, and a secure payment gateway. We also need a review system and an admin dashboard to oversee everything.   
+BA: And to manage expectations, what are we explicitly leaving out for now?   
+Client: We are focusing solely on a web-based platform, so no native iOS or Android apps. We also won't be doing real-time GPS tracking, 3rd party insurance integration, or AI-driven dynamic pricing. Also, the system will only support English at this stage.
+BA: Let’s walk through the user roles. You mentioned Customers and Admins. How do they interact with the system differently?   
+Client: Customers need to be able to register and log in securely. They should browse our fleet with filters for price or brand. Once they find a car, they send a rental request. It shouldn't be instant; an Admin must approve or reject that request first.   
+BA: What happens after the Admin approves the request?   
+Client: The customer gets a notification and proceeds to pay. We want to support simulated or basic integrations like PayPal or Stripe. Once paid, the vehicle status must update automatically so it's not available to others. After the trip, the customer should be prompted to leave a review.   
+BA: And for the Admin’s day-to-day operations?   
+Client: They need full control over the inventory—adding, removing, or editing vehicle data. They also need to track maintenance. If a car is in the shop, the Admin updates its status so it’s hidden from the customer search.
+BA: Let’s talk performance. How many people do you expect to use this at once?   
+Client: We’re aiming for up to 1,000 simultaneous users. The system needs to be fast—I don’t want people waiting more than 2 seconds for a page to load. It needs to be up 99.9% of the time.   
+BA: Security is obviously a priority. How should we handle data protection?   
+Client: All passwords must be hashed, and we’ll use JWT for sessions. Communication must be over HTTPS, especially for payments. Also, we need an "AdminLog" system. Every time an admin changes a record, I want it logged so we have a clear audit trail.   
+BA: Are there any specific hardware or software constraints we should document?   
+Client: It should run on any modern browser like Chrome or Edge. On the server side, we’re looking at Ubuntu or Windows Server, using PostgreSQL as our primary database.
+BA: Finally, what kind of support materials will your team need once the software is delivered?   
+Client: We’ll need a comprehensive User Manual for the customers and a detailed Admin Guide for my staff. If we could have some tooltips or an "Online Help" section within the UI, that would be even better.   
+BA: Perfect. I have enough information to finalize the SRS document, including the functional hierarchy, use case diagrams, and the full list of abbreviations like JWT, API, and SQL.   
+Client: Great. Let's make sure the formatting is clean—Arial font, size 11, as per the project standards.  I look forward to the first draft.

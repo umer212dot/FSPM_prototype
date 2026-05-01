@@ -1,0 +1,27 @@
+1	Performance Requirements
+The Vehicle Rental System is designed to handle multiple concurrent user interactions, including customer bookings, admin updates, and payment transactions, without performance degradation. The system shall ensure:
+•	Response time of under 2 seconds for booking, payment processing, and vehicle browsing operations.
+•	Scalability to support up to 1,000 simultaneous users with horizontal backend scaling via Node.js.
+•	Availability of 99.9%, with automatic recovery from service interruptions.
+•	Efficient data handling for real-time vehicle status updates, review submissions, and maintenance records through optimized PostgreSQL queries.
+•	Consistency and concurrency control to avoid double-booking scenarios or conflicting updates to vehicle availability or rental statuses.
+2	Safety Requirements
+The system minimizes the risk of operational and data loss by implementing several safeguards:
+•	Data validation on both frontend and backend to prevent incorrect or malformed entries, such as invalid dates or license numbers.
+•	Scheduled backups of rental, user, and vehicle data to prevent data loss.
+•	Error logging and exception handling to capture issues in the booking or payment process without crashing the system.
+•	Admin access to sensitive operations such as deleting vehicles or updating maintenance logs is restricted and logged via the “AdminLog” module to ensure traceability and accountability.
+•	Any system failure during payment or booking will trigger rollback mechanisms to avoid financial or transactional inconsistencies.
+3	Security Requirements
+The system enforces robust security measures to protect user data and ensure proper access control:
+•	Role-based authentication and authorization differentiate access for Customer and Admin accounts, implemented through the User class.
+•	All passwords are securely hashed and authentication tokens are used for secure session management.
+•	Only authorized admins can access or modify records like Vehicle, AdminLog, or MaintenanceRecord tables.
+•	Sensitive operations (e.g., payment processing) require secure HTTPS communication, and payment data is protected using encryption.
+•	Audit trails for all critical admin activities are maintained using the AdminLog class for compliance and traceability.
+4	User Documentation
+The following user documentation will be delivered alongside the Vehicle Rental System:
+•	User Manual: A comprehensive PDF guide explaining system features for both customers and admins.
+•	Admin Guide: A separate manual for administrative tasks including vehicle management, maintenance logging, and user supervision.
+•	Online Help System: Context-sensitive help embedded within the UI using tooltips and modals for tasks like booking, payments, and reviews.
+•	Video Tutorial: An optional walkthrough video for first-time users explaining how to register, book a vehicle, and make payments.
